@@ -1,0 +1,109 @@
+.stat-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* 🔹 Kartu statistik utama */
+.stat-card {
+  flex: 1 1 calc(25% - 16px);
+  min-width: 200px;
+  max-width: 240px;
+  background: linear-gradient(145deg, #ffffff, #f8fafc);
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+  animation: fadeInUp 0.5s ease forwards;
+  opacity: 0;
+}
+
+.stat-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.stat-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.stat-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.stat-card:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+/* 🔹 Animasi muncul halus */
+@keyframes fadeInUp {
+  0% {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 🔹 Efek hover lembut */
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* 🔹 Bagian atas: ikon + label */
+.stat-card-top {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+/* 🔹 Ikon */
+.icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+  margin-right: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+/* 🔹 Variasi warna ikon (kamu bisa sesuaikan dengan data) */
+.icon.green {
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+}
+.icon.blue {
+  background: linear-gradient(135deg, #2980b9, #3498db);
+}
+.icon.orange {
+  background: linear-gradient(135deg, #f39c12, #f1c40f);
+}
+.icon.red {
+  background: linear-gradient(135deg, #e74c3c, #ff6b6b);
+}
+
+/* 🔹 Teks label */
+.text h4 {
+  font-size: 13px;
+  margin: 0;
+  color: #555;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.text p {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 4px 0 0;
+  color: #1a1a1a;
+  letter-spacing: 0.3px;
+}

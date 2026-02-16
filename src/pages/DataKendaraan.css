@@ -1,0 +1,322 @@
+.data-container {
+  background-color: #f7f8fa;
+  min-height: 100vh;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* HEADER */
+.data-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.data-header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+}
+
+.update-text {
+  font-size: 13px;
+  color: #999;
+}
+
+.update-text span {
+  color: #444;
+  font-weight: 500;
+}
+
+/* === FILTER SECTION WRAPPER === */
+.filter-section {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+  background: linear-gradient(135deg, #ffffff 0%, #f9fafc 100%);
+  padding: 14px 20px;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.filter-section:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+/* === DROPDOWN (SELECT) STYLE === */
+.filter-section select {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background-color: #f8fafc;
+  color: #1f2937;
+  font-size: 14px;
+  font-weight: 500;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, #007bff 50%),
+                    linear-gradient(135deg, #007bff 50%, transparent 50%);
+  background-position: calc(100% - 16px) calc(50% + 2px),
+                       calc(100% - 10px) calc(50% + 2px);
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+  padding-right: 34px;
+}
+
+.filter-section select:hover {
+  background-color: #ffffff;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.filter-section select:focus {
+  border-color: #0056b3;
+  box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.15);
+}
+
+/* === BUTTON (jika ada) === */
+.filter-section button {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+}
+
+.filter-section button:hover {
+  background: linear-gradient(135deg, #0056b3, #00408f);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 91, 187, 0.2);
+}
+
+.filter-section button:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+
+
+
+.add-btn {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #0066ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-btn:hover {
+  background-color: #0052d4;
+}
+
+/* TABLE WRAPPER */
+.table-container {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 10px;
+  scrollbar-color: #c9d6f0 #f7f8fa; /* custom scrollbar */
+  scrollbar-width: thin;
+}
+
+/* Agar hanya area tabel yang bisa di-scroll */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* TABLE STYLE */
+/* === TABLE STYLE (diperbarui) === */
+table {
+  width: 100%;
+  min-width: 1300px;
+  border-collapse: collapse;
+  table-layout: fixed; /* 🔹 biar tiap kolom konsisten */
+}
+
+/* Header tabel */
+thead {
+  background-color: #f2f4f7;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 14px 18px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 🔹 Lebar kolom disesuaikan agar tidak tabrakan */
+th:nth-child(1),
+td:nth-child(1) {
+  width: 40px;
+  text-align: center;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+  width: 140px; /* Gambar */
+  text-align: center;
+}
+
+th:nth-child(3),
+td:nth-child(3) {
+  width: 160px; /* Plat Nomor */
+  text-align: left;
+}
+
+/* Tambahan agar teks header tidak bertabrakan */
+th {
+  font-weight: 600;
+  color: #222;
+  white-space: normal; /* 🔹 biar bisa multi-line */
+  line-height: 1.4;
+  text-align: left;
+}
+
+/* Gambar kendaraan */
+.vehicle-img {
+  width: 80px;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+/* Hover efek tetap */
+tbody tr:hover {
+  background-color: #f9fafb;
+  transition: background 0.2s ease;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.status.active {
+  background-color: #e0f7e7;
+  color: #2b9b55;
+}
+
+.status.inactive {
+  background-color: #fdecea;
+  color: #d63031;
+}
+
+/* Tombol aksi */
+th:last-child,
+td:last-child {
+  text-align: center;
+  width: 220px;
+}
+
+.aksi-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.edit-btn {
+  background-color: #1a4eb0;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background-color: #163f8c;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Hover row effect */
+tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  table {
+    min-width: 900px;
+  }
+}
+
+@media (max-width: 768px) {
+  .aksi-cell {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .filter-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-section select,
+  .filter-section button {
+    width: 100%;
+  }
+}}

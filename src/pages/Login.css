@@ -1,0 +1,222 @@
+/* ======== RESET ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ======== LOGIN PAGE ======== */
+.login-page {
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #0a2e65 0%, #1e3a8a 50%, #2f6fed 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background floating circles */
+.login-page::before,
+.login-page::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.09);
+  filter: blur(50px);
+  animation: float 9s infinite ease-in-out;
+}
+
+.login-page::before {
+  top: -80px;
+  right: -60px;
+}
+
+.login-page::after {
+  bottom: -100px;
+  left: -60px;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(30px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ======== LOGO POJOK ======== */
+.top-logo {
+  position: absolute;
+  top: 32px;
+  left: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.top-logo img {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+}
+
+/* ======== BOX LOGIN ======== */
+.login-box {
+  width: 400px;
+  padding: 40px 34px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======== TEKS ======== */
+.login-box h3 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.login-box p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 25px;
+}
+
+/* ======== LABEL ======== */
+label {
+  display: block;
+  color: #f3f3f3;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+/* ======== INPUT GROUP ======== */
+.input-group {
+  position: relative;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+/* Icon kiri (email) */
+.input-group icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: rgba(255,255,255,0.75);
+  pointer-events: none;
+}
+
+/* Input */
+.input-group input {
+  width: 100%;
+  height: 46px;
+
+  padding-left: 40px;
+  padding-right: 40px;
+
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.10);
+  color: #fff;
+  outline: none;
+  font-size: 14px;
+
+  transition: all 0.3s ease;
+}
+
+.input-group input::placeholder {
+  color: rgba(255,255,255,0.55);
+}
+
+.input-group input:focus {
+  border-color: #90caf9;
+  box-shadow: 0 0 12px rgba(144,202,249,0.25);
+  background: rgba(255,255,255,0.18);
+}
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  font-size: 18px; /* Ukuran icon standar */
+  line-height: 1;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ======== LINK ======== */
+.extra-links {
+  text-align: right;
+  margin-bottom: 18px;
+}
+
+.extra-links a {
+  font-size: 12px;
+  color: #d0e6ff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.extra-links a:hover {
+  text-decoration: underline;
+}
+
+/* ======== BUTTON LOGIN ======== */
+.btn-login {
+  width: 100%;
+  height: 46px;
+  border-radius: 10px;
+  border: none;
+  background: #2f80ed;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  background: #1c64d1;
+}
+
+/* ======== REGISTER LINK ======== */
+.register-link {
+  margin-top: 14px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.85);
+}
+
+.register-link a {
+  color: #d2e4ff;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,147 @@
+/* 🌟 Container utama form */
+.form-container {
+  background: linear-gradient(180deg, #ffffff 0%, #f9fafb 100%);
+  padding: 48px 64px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  width: calc(100% - 300px);
+  margin-left: 180px;
+  margin-top: 60px;
+  margin-bottom: 60px;
+  min-height: calc(100vh - 100px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: all 0.3s ease-in-out;
+  border: 1px solid #edf2f7;
+}
+
+/* 🧾 Judul form */
+.form-container h2 {
+  font-size: 24px;
+  color: #1e293b;
+  font-weight: 700;
+  margin-bottom: 30px;
+  letter-spacing: 0.4px;
+  border-left: 5px solid #1a4eb0;
+  padding-left: 12px;
+}
+
+/* 🧩 Grid form input */
+.kendaraan-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 36px;
+}
+
+/* 🏷️ Label input */
+.kendaraan-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: #334155;
+  font-size: 15px;
+  letter-spacing: 0.3px;
+  transition: color 0.2s ease;
+}
+
+.kendaraan-form label:hover {
+  color: #1a4eb0;
+}
+
+/* 🧠 Input & select */
+.kendaraan-form input,
+.kendaraan-form select {
+  margin-top: 8px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #cfd8e3;
+  background-color: #f9fafb;
+  font-size: 15px;
+  color: #333;
+  transition: all 0.25s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.kendaraan-form input::placeholder {
+  color: #a0aec0;
+}
+
+/* ✨ Efek fokus */
+.kendaraan-form input:focus,
+.kendaraan-form select:focus {
+  border-color: #1a4eb0;
+  box-shadow: 0 0 6px rgba(26, 78, 176, 0.3);
+  background-color: #fff;
+  outline: none;
+  transform: translateY(-1px);
+}
+
+/* 🚀 Tombol submit */
+.submit-btn {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, #1a4eb0, #3b7dff);
+  color: #fff;
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 10px rgba(26, 78, 176, 0.25);
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #163f8c, #3569e0);
+  box-shadow: 0 6px 15px rgba(26, 78, 176, 0.35);
+  transform: translateY(-2px);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(26, 78, 176, 0.25);
+}
+
+/* 🖼️ Preview gambar */
+.preview-container {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.preview-img {
+  width: 160px;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 8px;
+  border: 2px solid #e2e8f0;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.preview-img:hover {
+  transform: scale(1.05);
+}
+
+/* 📱 Responsif */
+@media (max-width: 992px) {
+  .form-container {
+    width: calc(100% - 100px);
+    margin-left: 80px;
+    padding: 32px;
+  }
+
+  .kendaraan-form {
+    grid-template-columns: 1fr;
+  }
+
+  .submit-btn {
+    font-size: 15px;
+    padding: 14px;
+  }
+}

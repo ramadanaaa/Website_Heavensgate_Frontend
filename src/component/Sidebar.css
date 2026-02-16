@@ -1,0 +1,101 @@
+.sidebar {
+  width: 180px;
+  background-color: #1a4eb0;
+  color: white;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 0;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  overflow: hidden;
+  padding-top: 20px;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: relative;
+}
+
+.sidebar ul li {
+  padding: 10px 18px; /* dikurangi dari 12px 24px */
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-size: 14px; /* sedikit diperkecil */
+  border-radius: 16px 0 0 16px;
+  margin: 4px 0 4px 6px;
+  position: relative;
+  z-index: 1;
+}
+
+/* efek hover */
+.sidebar ul li:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateX(4px);
+}
+
+/* efek item aktif */
+.sidebar ul li.active {
+  background-color: white;
+  color: #1a4eb0;
+  font-weight: 600;
+  border-radius: 16px 0 0 16px;
+  margin-left: 6px;
+  transform: translateX(4px);
+  box-shadow: inset -2px 0 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+/* highlight bar di sisi kiri */
+.sidebar ul li.active::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 50%;
+  background-color: #fff;
+  border-radius: 3px;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+  animation: slideIn 0.3s ease;
+}
+
+/* animasi highlight muncul */
+@keyframes slideIn {
+  from {
+    height: 0;
+    opacity: 0;
+  }
+  to {
+    height: 50%;
+    opacity: 1;
+  }
+}
+
+/* Responsif: Sidebar auto mengecil di layar kecil */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 150px;
+  }
+
+  .sidebar ul li {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+
+  .logo {
+    font-size: 14px;
+  }
+}

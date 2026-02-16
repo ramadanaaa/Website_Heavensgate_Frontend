@@ -1,0 +1,171 @@
+/* === PAGE WRAPPER === */
+.settings-container {
+  padding: 32px 48px;
+  font-family: "Poppins", sans-serif;
+  max-width: 1600px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease;
+}
+
+/* Animasi lembut */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* === LAYOUT UTAMA (SIDE + CONTENT) === */
+.settings-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+/* === SIDEBAR === */
+.settings-sidebar {
+  width: 210px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px 0;
+  box-shadow: 0px 4px 14px rgba(0,0,0,0.06);
+  position: sticky;
+  top: 90px;
+  flex-shrink: 0;
+}
+
+/* Sidebar items */
+.settings-sidebar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.settings-sidebar li {
+  padding: 14px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #475569;
+  transition: all 0.25s ease;
+  border-left: 4px solid transparent;
+}
+
+.settings-sidebar li:hover {
+  background: #F3F8FF;
+  color: #2F80ED;
+}
+
+.settings-sidebar li.active {
+  background: #E8F1FF;
+  color: #2F80ED;
+  border-left-color: #2F80ED;
+}
+
+/* === CONTENT AREA === */
+.settings-content {
+  flex-grow: 1;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 48px;
+  box-shadow: 0px 4px 14px rgba(0,0,0,0.05);
+  
+  /* biar melebar elegan ke kanan */
+  width: calc(100% + 220px);
+  margin-right: -220px;
+  transition: 0.3s ease;
+}
+
+/* Title */
+.settings-container h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.settings-container p {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+/* === SECTION === */
+.settings-section {
+  margin-bottom: 28px;
+}
+
+/* Label */
+.settings-section label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+.settings-section input,
+.settings-section select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.4px solid #e2e8f0;
+  border-radius: 8px;
+  background: #F9FAFB;
+  font-size: 13px;
+  transition: 0.25s ease;
+}
+
+/* Input focus */
+.settings-section input:focus,
+.settings-section select:focus {
+  border-color: #2F80ED;
+  box-shadow: 0 0 0 3px rgba(47,128,237,0.12);
+  outline: none;
+}
+
+/* Divider */
+.settings-section hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 26px 0;
+}
+
+/* Info text kecil */
+.settings-section .info-text {
+  margin-top: 5px;
+  font-size: 12.5px;
+  color: #6b7280;
+}
+
+/* === BUTTONS === */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  margin-top: 14px;
+}
+
+/* Primary */
+button:not(.danger) {
+  background: #2F80ED;
+  color: #fff;
+}
+
+button:not(.danger):hover {
+  background: #2563EB;
+  transform: translateY(-1px);
+}
+
+/* Danger */
+button.danger {
+  background: #EF4444;
+  color: #fff;
+}
+
+button.danger:hover {
+  background: #DC2626;
+  transform: translateY(-1px);
+}

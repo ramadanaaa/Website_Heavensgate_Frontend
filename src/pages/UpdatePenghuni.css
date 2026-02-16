@@ -1,0 +1,125 @@
+/* 🌈 Layout utama */
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5f7fb;
+}
+
+/* 📦 Main content — biar form bisa ketengah */
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* ⬅️ ini yang bikin vertikal tengah */
+  flex-direction: column;
+  padding: 20px;
+}
+
+/* 🌟 Container Form */
+.form-container {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  width: 600px;
+  max-width: 95%;
+  transition: all 0.3s ease;
+}
+
+.form-container:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* 🏷️ Judul Form */
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1a4eb0;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* 📋 Form Group */
+.form-update .form-group {
+  margin-bottom: 18px;
+}
+
+/* Label */
+.form-update label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 15px;
+}
+
+/* Input & Select */
+.form-update input,
+.form-update select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.8px solid #d0d7e2;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #f9fbff;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+/* Fokus efek */
+.form-update input:focus,
+.form-update select:focus {
+  outline: none;
+  border-color: #1a4eb0;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(26, 78, 176, 0.15);
+}
+
+/* Tombol */
+.btn-submit {
+  background-color: #1a4eb0;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-right: 10px;
+}
+
+.btn-submit:hover {
+  background-color: #144099;
+  transform: translateY(-1px);
+}
+
+.btn-cancel {
+  background-color: #e0e0e0;
+  color: #333;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-cancel:hover {
+  background-color: #cfcfcf;
+  transform: translateY(-1px);
+}
+
+/* Responsif */
+@media (max-width: 650px) {
+  .form-container {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .form-container h2 {
+    font-size: 20px;
+  }
+}

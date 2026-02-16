@@ -1,0 +1,176 @@
+.logakses-container {
+  flex: 1;
+  padding: 24px;
+  background-color: #f5f6fa;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.logakses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logakses-header h2 {
+  color: #333;
+  font-size: 22px;
+  margin: 0;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.btn-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  color: #2f80ed;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1.5px solid #d6e4ff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(47, 128, 237, 0.08);
+}
+
+.btn-filter:hover {
+  background: #f5faff;
+  border-color: #2f80ed;
+  box-shadow: 0 4px 10px rgba(47, 128, 237, 0.18);
+}
+
+.btn-filter:active {
+  transform: scale(0.96);
+}
+
+.dropdown-filter {
+  border: 1.5px solid #d6e4ff;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #333;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(47, 128, 237, 0.08);
+}
+
+.dropdown-filter:hover {
+  border-color: #2f80ed;
+  background: #f5faff;
+}
+
+.dropdown-filter:focus {
+  border-color: #2f80ed;
+  box-shadow: 0 0 0 3px rgba(47, 128, 237, 0.25);
+}
+
+.table-wrapper {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.logakses-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.logakses-table thead {
+  background-color: #f1f1f1;
+}
+
+.logakses-table th,
+.logakses-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.logakses-table th {
+  color: #555;
+  font-weight: 600;
+}
+
+.logakses-table tr:hover {
+  background-color: #f9f9f9;
+}
+
+.car-image {
+  width: 80px;
+  height: auto;
+  border-radius: 4px;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.status-masuk {
+  background-color: #d3f9d8;
+  color: #2e8b57;
+}
+
+.status-keluar {
+  background-color: #ffe3e3;
+  color: #c0392b;
+}
+
+.btn-detail {
+  border: 1px solid #ccc;
+  background-color: #fff;
+  color: #333;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.btn-detail:hover {
+  background-color: #f2f2f2;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  gap: 8px;
+}
+
+.page-btn,
+.page-number {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  background: white;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.page-number.active {
+  background: #2f80ed;
+  color: white;
+  border-color: #2f80ed;
+}
+
+.page-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
